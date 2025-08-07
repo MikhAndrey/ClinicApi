@@ -25,7 +25,7 @@ func main() {
 
 	// Auth
 	http.Handle("/login", handlers.LoginHandler)
-	http.Handle("/login", handlers.RefreshHandler)
+	http.Handle("/refresh", handlers.RefreshHandler)
 
 	// REST endpoints (secured)
 	http.Handle("/customers", middleware.AuthMiddleware(
